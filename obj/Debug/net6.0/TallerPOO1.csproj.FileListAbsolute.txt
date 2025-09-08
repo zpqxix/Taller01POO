@@ -1,0 +1,14 @@
+C:\Users\Zuleta\Desktop\TallerPOO1\bin\Debug\net6.0\TallerPOO1.exe
+C:\Users\Zuleta\Desktop\TallerPOO1\bin\Debug\net6.0\TallerPOO1.deps.json
+C:\Users\Zuleta\Desktop\TallerPOO1\bin\Debug\net6.0\TallerPOO1.runtimeconfig.json
+C:\Users\Zuleta\Desktop\TallerPOO1\bin\Debug\net6.0\TallerPOO1.dll
+C:\Users\Zuleta\Desktop\TallerPOO1\bin\Debug\net6.0\TallerPOO1.pdb
+C:\Users\Zuleta\Desktop\TallerPOO1\obj\Debug\net6.0\TallerPOO1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Zuleta\Desktop\TallerPOO1\obj\Debug\net6.0\TallerPOO1.AssemblyInfoInputs.cache
+C:\Users\Zuleta\Desktop\TallerPOO1\obj\Debug\net6.0\TallerPOO1.AssemblyInfo.cs
+C:\Users\Zuleta\Desktop\TallerPOO1\obj\Debug\net6.0\TallerPOO1.csproj.CoreCompileInputs.cache
+C:\Users\Zuleta\Desktop\TallerPOO1\obj\Debug\net6.0\TallerPOO1.dll
+C:\Users\Zuleta\Desktop\TallerPOO1\obj\Debug\net6.0\refint\TallerPOO1.dll
+C:\Users\Zuleta\Desktop\TallerPOO1\obj\Debug\net6.0\TallerPOO1.pdb
+C:\Users\Zuleta\Desktop\TallerPOO1\obj\Debug\net6.0\TallerPOO1.genruntimeconfig.cache
+C:\Users\Zuleta\Desktop\TallerPOO1\obj\Debug\net6.0\ref\TallerPOO1.dll
